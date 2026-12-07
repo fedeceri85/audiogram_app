@@ -39,7 +39,7 @@ class Ui_MainWindow:
         self.ear_box = QComboBox()
         self.noise_check = QCheckBox("White noise on")
         self.noise_level_box = QDoubleSpinBox()
-        self.noise_level_box.setSuffix(" dBFS")
+        self.noise_level_box.setSuffix(" dB SPL")
 
         settings = QGroupBox("Settings")
         settings_layout = QFormLayout(settings)
