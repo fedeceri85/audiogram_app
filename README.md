@@ -1,6 +1,6 @@
 # AUDIOGRAM APP
 
-A simple audiogram simulator for outreach activities and student tutorials.
+A simple audiogram simulator.
 
 ## How to run
 

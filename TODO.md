@@ -16,7 +16,7 @@
 - [ ] Listen test on the headphones: ear routing, clicks, noise on/off
 - [ ] Mac system volume used for calibration (fix and document it)
 - [ ] Re-measure headphone calibrations (Sennheiser, Sony WH-1000XM3, Bose) on the Windows outreach laptop, wired, same volume and ANC setting as testing
-- [ ] Measure white-noise SPL at one setting -> add NOISE_CALIBRATION constant (noise is in dBFS until then)
+- [ ] Measure white-noise SPL per headphone (play noise at a known level, read the meter, note A- or flat weighting) -> replace the "noise" PLACEHOLDER in HEADPHONE_CALIBRATIONS
 - [ ] Confirm Bose model (QC3 = on-ear -> ISO 389-1; Sony = over-ear -> ISO 389-8)
 - [ ] Look up and verify ISO 389 reference values
 - [ ] Start level: fixed 40 dB SPL, or a fixed amount above the reference at each frequency?
