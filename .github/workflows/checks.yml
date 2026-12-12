@@ -1,0 +1,20 @@
+name: checks
+
+# Run on every pull request, and on main after a merge (used by the README badge)
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  ruff:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v10.4.2
+      # --only-dev installs ruff but not the app's own libraries
+      - run: uv run --only-dev ruff format --check
+      - run: uv run --only-dev ruff check
